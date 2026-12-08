@@ -1,0 +1,28 @@
+---
+pagetitle: "SINDy"
+---
+
+::: {.rtx-hero}
+[Controle baseado em dados]{.rtx-eyebrow}
+
+# SINDy {.unnumbered .unlisted}
+
+Identificação esparsa de dinâmicas não lineares (SINDy): formulação, STLSQ e prática.
+
+[Prof. Dr. Raphael Teixeira · UFPA, Campus de Tucuruí]{.rtx-meta}
+
+::: {.rtx-acoes}
+[GitHub](https://github.com/raphateixeira/SINDy){.rtx-btn} [Panorama do controle baseado em dados](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/){.rtx-btn}
+:::
+:::
+
+**Nota**
+
+* [SINDy](Notas/SINDyNota.qmd) — Sparse Identification of Nonlinear Dynamics.
+
+**Apresentações**
+
+* [SINDy](Notas/SINDy01Introducao.qmd)
+* [STLSQ na Prática](Notas/SINDy02STLSQPratica.qmd)
+
+**Outros métodos:** [DeePC](https://raphateixeira.github.io/DeePC/) · [Koopman](https://raphateixeira.github.io/Koopman/) · [DMD e EDMD](https://raphateixeira.github.io/DMD-EDMD/) · [Aprendizagem por Reforço](https://raphateixeira.github.io/RL/).

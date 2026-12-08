@@ -1,0 +1,28 @@
+# Quarto
+/.quarto/
+**/*.quarto_ipynb
+/_site/
+*_cache/
+*_files/
+_environment.local
+
+# Tema compartilhado: baixado de raphateixeira/.github no build (ver .github/scripts/atualizar-tema.sh na raiz de GitRTx)
+/TemaRTx.scss
+
+# PDFs de terceiros — só locais, NUNCA versionar
+/Referencias/
+*.pdf
+
+# MATLAB
+*.asv
+*.autosave
+
+# Sistema e ferramentas
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.claude/
+.luarc.json
+*.log
+
+/_*.local
