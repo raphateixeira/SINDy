@@ -12,7 +12,7 @@ Identificação esparsa de dinâmicas não lineares (SINDy): formulação, STLSQ
 [Prof. Dr. Raphael Teixeira · UFPA, Campus de Tucuruí]{.rtx-meta}
 
 ::: {.rtx-acoes}
-[GitHub](https://github.com/raphateixeira/SINDy){.rtx-btn} [Panorama do controle baseado em dados](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/){.rtx-btn}
+[GitHub](https://github.com/raphateixeira/SINDy){.rtx-btn} [Índice dos métodos](https://raphateixeira.github.io/Notas/#controle-dados){.rtx-btn}
 :::
 :::
 

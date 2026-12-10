@@ -38,8 +38,8 @@ website:
           - text: "Aprendizagem por Reforço"
             href: https://raphateixeira.github.io/RL/
           - text: "---"
-          - text: "Panorama"
-            href: https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/
+          - text: "Índice dos métodos"
+            href: https://raphateixeira.github.io/Notas/#controle-dados
       - icon: github
         href: https://github.com/raphateixeira/SINDy
         aria-label: Repositório no GitHub
